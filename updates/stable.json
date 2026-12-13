@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "amitsami/zunevio-releases",
-  "version_code": 174,
-  "tag_name": "v1.7.4",
-  "html_url": "https://github.com/amitsami/zunevio-releases/releases/tag/v1.7.4",
+  "version_code": 175,
+  "tag_name": "v1.7.5",
+  "html_url": "https://github.com/amitsami/zunevio-releases/releases/tag/v1.7.5",
   "draft": false,
   "prerelease": false,
-  "published_at": "2026-12-12T15:57:32Z",
-  "body": "Zunéviu 1.7.4 — Bug fixes and stability improvements. Version code 174.",
+  "published_at": "2026-12-13T13:44:03Z",
+  "body": "Zunéviu 1.7.5 — Liquid Glass is the default icon, icon changes now always apply, and Liquid Glass works from Android 8 with a richer frost below Android 12. Premium Home cards with an Apple-style animated play button, load more by scrolling past the end, a cleaner Home title, and a shorter changelog. Version code 175.",
   "assets": [
     {
-      "name": "Zunevio-1.7.4-universal.apk",
-      "size": 86511065,
-      "digest": "sha256:7f17d130060207896d2e457e20f8ab91a8962ec1863cc2d822ddeca9aac1c836",
-      "browser_download_url": "https://github.com/amitsami/zunevio-releases/releases/download/v1.7.4/Zunevio-1.7.4-universal.apk"
+      "name": "Zunevio-1.7.5-universal.apk",
+      "size": 87440970,
+      "digest": "sha256:e4e5d539832d4560582fa18d156f5351a8bde7ac149a40dba19b18f5b8d4d472",
+      "browser_download_url": "https://github.com/amitsami/zunevio-releases/releases/download/v1.7.5/Zunevio-1.7.5-universal.apk"
     },
     {
-      "name": "Zunevio-1.7.4-arm64.apk",
-      "size": 45918626,
-      "digest": "sha256:d78e1cfbdcabf847a904b6750050c4f440d2d83011ce12431716698cc10ead51",
-      "browser_download_url": "https://github.com/amitsami/zunevio-releases/releases/download/v1.7.4/Zunevio-1.7.4-arm64.apk"
+      "name": "Zunevio-1.7.5-arm64.apk",
+      "size": 46848531,
+      "digest": "sha256:86e77b6a2b90e97475d02886326b673d62e6915fce79a2df01c2827515aeca7f",
+      "browser_download_url": "https://github.com/amitsami/zunevio-releases/releases/download/v1.7.5/Zunevio-1.7.5-arm64.apk"
     }
   ]
 }
